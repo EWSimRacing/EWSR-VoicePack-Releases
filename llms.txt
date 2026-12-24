@@ -1,0 +1,9 @@
+# EWSR Race Cast Voice Packs
+
+> Official local voice pack downloads for EWSR Race Cast, the Windows AI commentary app for sim racing. The booth voices are Marvin Makai (caller), Marley Mae (analyst), and Reese Raines (pit lane reporter). Voice packs run offline with no API keys. English primary; supported Spanish, Italian, and German commentary with Race Cast Pro.
+
+## Links
+
+- [EWSR Race Cast](https://ewsimracing.gg/racecast)
+- [Voice pack releases](https://github.com/EWSimRacing/EWSR-VoicePack-Releases/releases)
+- [Race Cast app releases](https://github.com/EWSimRacing/EWSR-RaceCast-Releases)
